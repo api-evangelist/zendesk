@@ -146,24 +146,18 @@ Everything profiled for Zendesk is published on APIs.io rather than in this repo
 - [Zendesk Skill-Based Routing API](https://apis.io/apis/zendesk/skill-based-routing/) — The Zendesk Skill-Based Routing API lets you manage skills and skill-based routing rules that match tickets to agents with the right expertise. You can…
 - [Zendesk Account Settings API](https://apis.io/apis/zendesk/zendesk-account-settings-api/) — The Account Settings API from Zendesk — 1 operation(s) for account settings.
 - [Zendesk Activity Stream API](https://apis.io/apis/zendesk/zendesk-activity-stream-api/) — The Activity Stream API from Zendesk — 3 operation(s) for activity stream.
-- [Zendesk Approval Requests API](https://apis.io/apis/zendesk/zendesk-approval-requests-api/) — The Approval Requests API from Zendesk — 3 operation(s) for approval requests.
-- [Zendesk AssigneeFieldAssignableAgents API](https://apis.io/apis/zendesk/zendesk-assigneefieldassignableagents-api/) — The AssigneeFieldAssignableAgents API from Zendesk — 3 operation(s) for assigneefieldassignableagents.
-- [Zendesk AssigneeFieldAssignableGroups API](https://apis.io/apis/zendesk/zendesk-assigneefieldassignablegroups-api/) — The AssigneeFieldAssignableGroups API from Zendesk — 1 operation(s) for assigneefieldassignablegroups.
 - [Zendesk Attachments API](https://apis.io/apis/zendesk/zendesk-attachments-api/) — The Attachments API from Zendesk — 4 operation(s) for attachments.
 - [Zendesk Audit Logs API](https://apis.io/apis/zendesk/zendesk-audit-logs-api/) — The Audit Logs API from Zendesk — 3 operation(s) for audit logs.
 - [Zendesk Autocomplete API](https://apis.io/apis/zendesk/zendesk-autocomplete-api/) — The Autocomplete API from Zendesk — 1 operation(s) for autocomplete.
 - [Zendesk Automations API](https://apis.io/apis/zendesk/zendesk-automations-api/) — The Automations API from Zendesk — 6 operation(s) for automations.
-- [Zendesk Basics API](https://apis.io/apis/zendesk/zendesk-basics-api/) — The Basics API from Zendesk — 3 operation(s) for basics.
 - [Zendesk Bookmarks API](https://apis.io/apis/zendesk/zendesk-bookmarks-api/) — The Bookmarks API from Zendesk — 2 operation(s) for bookmarks.
 - [Zendesk Brand Agents API](https://apis.io/apis/zendesk/zendesk-brand-agents-api/) — The Brand Agents API from Zendesk — 2 operation(s) for brand agents.
 - [Zendesk Brands API](https://apis.io/apis/zendesk/zendesk-brands-api/) — The Brands API from Zendesk — 4 operation(s) for brands.
 - [Zendesk Channel Framework API](https://apis.io/apis/zendesk/zendesk-channel-framework-api/) — The Channel Framework API from Zendesk — 3 operation(s) for channel framework.
 - [Zendesk Conversation Log API](https://apis.io/apis/zendesk/zendesk-conversation-log-api/) — The Conversation Log API from Zendesk — 1 operation(s) for conversation log.
 - [Zendesk Custom Object Fields API](https://apis.io/apis/zendesk/zendesk-custom-object-fields-api/) — The Custom Object Fields API from Zendesk — 4 operation(s) for custom object fields.
-- [Zendesk Custom Object Records API](https://apis.io/apis/zendesk/zendesk-custom-object-records-api/) — The Custom Object Records API from Zendesk — 7 operation(s) for custom object records.
 - [Zendesk Custom Objects API](https://apis.io/apis/zendesk/zendesk-custom-objects-api/) — The Custom Objects API from Zendesk — 3 operation(s) for custom objects.
 - [Zendesk Custom Roles API](https://apis.io/apis/zendesk/zendesk-custom-roles-api/) — The Custom Roles API from Zendesk — 2 operation(s) for custom roles.
-- [Zendesk Custom Ticket Statuses API](https://apis.io/apis/zendesk/zendesk-custom-ticket-statuses-api/) — The Custom Ticket Statuses API from Zendesk — 4 operation(s) for custom ticket statuses.
 - [Zendesk Deletion Schedules API](https://apis.io/apis/zendesk/zendesk-deletion-schedules-api/) — The Deletion Schedules API from Zendesk — 2 operation(s) for deletion schedules.
 - [Zendesk Dynamic Content API](https://apis.io/apis/zendesk/zendesk-dynamic-content-api/) — The Dynamic Content API from Zendesk — 3 operation(s) for dynamic content.
 - [Zendesk Dynamic Content Item Variants API](https://apis.io/apis/zendesk/zendesk-dynamic-content-item-variants-api/) — The Dynamic Content Item Variants API from Zendesk — 4 operation(s) for dynamic content item variants.
@@ -174,15 +168,12 @@ Everything profiled for Zendesk is published on APIs.io rather than in this repo
 - [Zendesk Group Memberships API](https://apis.io/apis/zendesk/zendesk-group-memberships-api/) — The Group Memberships API from Zendesk — 6 operation(s) for group memberships.
 - [Zendesk Group SLA Policies API](https://apis.io/apis/zendesk/zendesk-group-sla-policies-api/) — The Group SLA Policies API from Zendesk — 4 operation(s) for group sla policies.
 - [Zendesk Groups API](https://apis.io/apis/zendesk/zendesk-groups-api/) — The Groups API from Zendesk — 4 operation(s) for groups.
-- [Zendesk Incremental Export API](https://apis.io/apis/zendesk/zendesk-incremental-export-api/) — The Incremental Export API from Zendesk — 7 operation(s) for incremental export.
-- [Zendesk Incremental Skill Based Routing API](https://apis.io/apis/zendesk/zendesk-incremental-skill-based-routing-api/) — The Incremental Skill Based Routing API from Zendesk — 3 operation(s) for incremental skill based routing.
 - [Zendesk Job Statuses API](https://apis.io/apis/zendesk/zendesk-job-statuses-api/) — The Job Statuses API from Zendesk — 4 operation(s) for job statuses.
 - [Zendesk Locales API](https://apis.io/apis/zendesk/zendesk-locales-api/) — The Locales API from Zendesk — 6 operation(s) for locales.
 - [Zendesk Lookup Relationships API](https://apis.io/apis/zendesk/zendesk-lookup-relationships-api/) — The Lookup Relationships API from Zendesk — 2 operation(s) for lookup relationships.
 - [Zendesk Macros API](https://apis.io/apis/zendesk/zendesk-macros-api/) — The Macros API from Zendesk — 15 operation(s) for macros.
 - [Zendesk OAuth Clients API](https://apis.io/apis/zendesk/zendesk-oauth-clients-api/) — The OAuth Clients API from Zendesk — 3 operation(s) for oauth clients.
 - [Zendesk OAuth Tokens API](https://apis.io/apis/zendesk/zendesk-oauth-tokens-api/) — The OAuth Tokens API from Zendesk — 2 operation(s) for oauth tokens.
-- [Zendesk Object Triggers API](https://apis.io/apis/zendesk/zendesk-object-triggers-api/) — The Object Triggers API from Zendesk — 7 operation(s) for object triggers.
 - [Zendesk Omnichannel Routing Queues API](https://apis.io/apis/zendesk/zendesk-omnichannel-routing-queues-api/) — The Omnichannel Routing Queues API from Zendesk — 4 operation(s) for omnichannel routing queues.
 - [Zendesk Organization Fields API](https://apis.io/apis/zendesk/zendesk-organization-fields-api/) — The Organization Fields API from Zendesk — 3 operation(s) for organization fields.
 - [Zendesk Organization Memberships API](https://apis.io/apis/zendesk/zendesk-organization-memberships-api/) — The Organization Memberships API from Zendesk — 7 operation(s) for organization memberships.
@@ -197,7 +188,6 @@ Everything profiled for Zendesk is published on APIs.io rather than in this repo
 - [Zendesk Search API](https://apis.io/apis/zendesk/zendesk-search-api/) — The Search API from Zendesk — 3 operation(s) for search.
 - [Zendesk Sessions API](https://apis.io/apis/zendesk/zendesk-sessions-api/) — The Sessions API from Zendesk — 6 operation(s) for sessions.
 - [Zendesk Sharing Agreements API](https://apis.io/apis/zendesk/zendesk-sharing-agreements-api/) — The Sharing Agreements API from Zendesk — 2 operation(s) for sharing agreements.
-- [Zendesk Skill Based Routing API](https://apis.io/apis/zendesk/zendesk-skill-based-routing-api/) — The Skill Based Routing API from Zendesk — 10 operation(s) for skill based routing.
 - [Zendesk SLA Policies API](https://apis.io/apis/zendesk/zendesk-sla-policies-api/) — The SLA Policies API from Zendesk — 4 operation(s) for sla policies.
 - [Zendesk Support Addresses API](https://apis.io/apis/zendesk/zendesk-support-addresses-api/) — The Support Addresses API from Zendesk — 3 operation(s) for support addresses.
 - [Zendesk Suspended Tickets API](https://apis.io/apis/zendesk/zendesk-suspended-tickets-api/) — The Suspended Tickets API from Zendesk — 7 operation(s) for suspended tickets.
@@ -205,7 +195,6 @@ Everything profiled for Zendesk is published on APIs.io rather than in this repo
 - [Zendesk Target Failures API](https://apis.io/apis/zendesk/zendesk-target-failures-api/) — The Target Failures API from Zendesk — 2 operation(s) for target failures.
 - [Zendesk Targets API](https://apis.io/apis/zendesk/zendesk-targets-api/) — The Targets API from Zendesk — 2 operation(s) for targets.
 - [Zendesk Ticket Audits API](https://apis.io/apis/zendesk/zendesk-ticket-audits-api/) — The Ticket Audits API from Zendesk — 5 operation(s) for ticket audits.
-- [Zendesk Ticket Comments API](https://apis.io/apis/zendesk/zendesk-ticket-comments-api/) — The Ticket Comments API from Zendesk — 7 operation(s) for ticket comments.
 - [Zendesk Ticket Content Pins API](https://apis.io/apis/zendesk/zendesk-ticket-content-pins-api/) — The Ticket Content Pins API from Zendesk — 2 operation(s) for ticket content pins.
 - [Zendesk Ticket Fields API](https://apis.io/apis/zendesk/zendesk-ticket-fields-api/) — The Ticket Fields API from Zendesk — 6 operation(s) for ticket fields.
 - [Zendesk Ticket Form Statuses API](https://apis.io/apis/zendesk/zendesk-ticket-form-statuses-api/) — The Ticket Form Statuses API from Zendesk — 5 operation(s) for ticket form statuses.
@@ -213,7 +202,6 @@ Everything profiled for Zendesk is published on APIs.io rather than in this repo
 - [Zendesk Ticket Import API](https://apis.io/apis/zendesk/zendesk-ticket-import-api/) — The Ticket Import API from Zendesk — 2 operation(s) for ticket import.
 - [Zendesk Ticket Metric Events API](https://apis.io/apis/zendesk/zendesk-ticket-metric-events-api/) — The Ticket Metric Events API from Zendesk — 1 operation(s) for ticket metric events.
 - [Zendesk Ticket Metrics API](https://apis.io/apis/zendesk/zendesk-ticket-metrics-api/) — The Ticket Metrics API from Zendesk — 2 operation(s) for ticket metrics.
-- [Zendesk Ticket Skips API](https://apis.io/apis/zendesk/zendesk-ticket-skips-api/) — The Ticket Skips API from Zendesk — 2 operation(s) for ticket skips.
 - [Zendesk Tickets API](https://apis.io/apis/zendesk/zendesk-tickets-api/) — The Tickets API from Zendesk — 26 operation(s) for tickets.
 - [Zendesk Trigger Categories API](https://apis.io/apis/zendesk/zendesk-trigger-categories-api/) — The Trigger Categories API from Zendesk — 3 operation(s) for trigger categories.
 - [Zendesk Triggers API](https://apis.io/apis/zendesk/zendesk-triggers-api/) — The Triggers API from Zendesk — 10 operation(s) for triggers.
@@ -223,7 +211,19 @@ Everything profiled for Zendesk is published on APIs.io rather than in this repo
 - [Zendesk Users API](https://apis.io/apis/zendesk/zendesk-users-api/) — The Users API from Zendesk — 23 operation(s) for users.
 - [Zendesk Views API](https://apis.io/apis/zendesk/zendesk-views-api/) — The Views API from Zendesk — 16 operation(s) for views.
 - [Zendesk Workspaces API](https://apis.io/apis/zendesk/zendesk-workspaces-api/) — The Workspaces API from Zendesk — 4 operation(s) for workspaces.
-- [Zendesk X Channel API](https://apis.io/apis/zendesk/zendesk-x-channel-api/) — The X Channel API from Zendesk — 4 operation(s) for x channel.
+- [Zendesk Approval Requests API](https://apis.io/apis/zendesk/zendesk-approval-requests-api/) — The Approval Requests API from Zendesk, for approval requests.
+- [Zendesk Assignee Field Assignable Agents API](https://apis.io/apis/zendesk/zendesk-assigneefieldassignableagents-api/) — The AssigneeFieldAssignableAgents API from Zendesk, for assigneefieldassignableagents.
+- [Zendesk Assignee Field Assignable Groups API](https://apis.io/apis/zendesk/zendesk-assigneefieldassignablegroups-api/) — The AssigneeFieldAssignableGroups API from Zendesk, for assigneefieldassignablegroups.
+- [Zendesk Basics API](https://apis.io/apis/zendesk/zendesk-basics-api/) — The Basics API from Zendesk, for basics.
+- [Zendesk Custom Object Records API](https://apis.io/apis/zendesk/zendesk-custom-object-records-api/) — The Custom Object Records API from Zendesk, for custom object records.
+- [Zendesk Custom Ticket Statuses API](https://apis.io/apis/zendesk/zendesk-custom-ticket-statuses-api/) — The Custom Ticket Statuses API from Zendesk, for custom ticket statuses.
+- [Zendesk Incremental Export API](https://apis.io/apis/zendesk/zendesk-incremental-export-api/) — The Incremental Export API from Zendesk, for incremental export.
+- [Zendesk Incremental Skill Based Routing API](https://apis.io/apis/zendesk/zendesk-incremental-skill-based-routing-api/) — The Incremental Skill Based Routing API from Zendesk, for incremental skill based routing.
+- [Zendesk Object Triggers API](https://apis.io/apis/zendesk/zendesk-object-triggers-api/) — The Object Triggers API from Zendesk, for object triggers.
+- [Zendesk Skill Based Routing API](https://apis.io/apis/zendesk/zendesk-skill-based-routing-api/) — The Skill Based Routing API from Zendesk, for skill based routing.
+- [Zendesk Ticket Comments API](https://apis.io/apis/zendesk/zendesk-ticket-comments-api/) — The Ticket Comments API from Zendesk, for ticket comments.
+- [Zendesk Ticket Skips API](https://apis.io/apis/zendesk/zendesk-ticket-skips-api/) — The Ticket Skips API from Zendesk, for ticket skips.
+- [Zendesk X Channel API](https://apis.io/apis/zendesk/zendesk-x-channel-api/) — The X Channel API from Zendesk, for x channel.
 
 ### Published properties
 
@@ -290,26 +290,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Zendesk Agentic Access](https://apis.io/agentic-access/zendesk/zendesk-agentic-access/)
 
-#### JSON Schema (16)
+#### JSON Schema (53)
 
 The data models the API reads and writes.
 
-- [Attachment](https://apis.io/schemas/zendesk/zendesk-support-attachment/)
-- [Comment](https://apis.io/schemas/zendesk/zendesk-support-comment/)
-- [CustomField](https://apis.io/schemas/zendesk/zendesk-support-custom-field/)
-- [Error](https://apis.io/schemas/zendesk/zendesk-support-error/)
-- [Organization](https://apis.io/schemas/zendesk/zendesk-support-organization/)
-- [OrganizationCreate](https://apis.io/schemas/zendesk/zendesk-support-organization-create/)
-- [OrganizationUpdate](https://apis.io/schemas/zendesk/zendesk-support-organization-update/)
-- [Ticket](https://apis.io/schemas/zendesk/zendesk-support-ticket/)
-- [TicketCreate](https://apis.io/schemas/zendesk/zendesk-support-ticket-create/)
-- [TicketUpdate](https://apis.io/schemas/zendesk/zendesk-support-ticket-update/)
-- [User](https://apis.io/schemas/zendesk/zendesk-support-user/)
-- [UserCreate](https://apis.io/schemas/zendesk/zendesk-support-user-create/)
-- [UserUpdate](https://apis.io/schemas/zendesk/zendesk-support-user-update/)
-- [Via](https://apis.io/schemas/zendesk/zendesk-support-via/)
-- [Zendesk Ticket](https://apis.io/schemas/zendesk/zendesk-ticket/)
-- [Zendesk User](https://apis.io/schemas/zendesk/zendesk-user/)
+- [ApprovalRequestObject](https://apis.io/schemas/zendesk/zendesk-approval-request-response/)
+- [ApprovalRequestsSearchResponse](https://apis.io/schemas/zendesk/zendesk-approval-requests-search-response/)
+- [AssigneeFieldAssignableGroupAgentsResponse](https://apis.io/schemas/zendesk/zendesk-assignee-field-assignable-group-agents-response/)
+- [AssigneeFieldAssignableGroupsAndAgentsSearchResponse](https://apis.io/schemas/zendesk/zendesk-assignee-field-assignable-groups-and-agents-search-response/)
+- [AssigneeFieldAssignableGroupsResponse](https://apis.io/schemas/zendesk/zendesk-assignee-field-assignable-groups-response/)
+- [BulkUpdateDefaultCustomStatusResponse](https://apis.io/schemas/zendesk/zendesk-bulk-update-default-custom-status-response/)
+- [CursorBasedExportIncrementalTicketsResponse](https://apis.io/schemas/zendesk/zendesk-cursor-based-export-incremental-tickets-response/)
+- [CursorBasedExportIncrementalUsersResponse](https://apis.io/schemas/zendesk/zendesk-cursor-based-export-incremental-users-response/)
+- [CustomObjectLimitsResponse](https://apis.io/schemas/zendesk/zendesk-custom-object-limits-response/)
+- [CustomObjectRecordResponse](https://apis.io/schemas/zendesk/zendesk-custom-object-record-response/)
+- [CustomObjectRecordsResponse](https://apis.io/schemas/zendesk/zendesk-custom-object-records-response/)
+- [CustomStatusResponse](https://apis.io/schemas/zendesk/zendesk-custom-status-response/)
+- [CustomStatusesResponse](https://apis.io/schemas/zendesk/zendesk-custom-statuses-response/)
+- [ExportIncrementalOrganizationsResponse](https://apis.io/schemas/zendesk/zendesk-export-incremental-organizations-response/)
+- [ExportIncrementalTicketEventsResponse](https://apis.io/schemas/zendesk/zendesk-export-incremental-ticket-events-response/)
+- [Incremental Skill-based Routing](https://apis.io/schemas/zendesk/zendesk-incremental-skill-based-routing/)
+- [ManySkillBasedRoutingAttributeValuesResponse](https://apis.io/schemas/zendesk/zendesk-many-skill-based-routing-attribute-values-response/)
+- [ObjectTriggerDefinitionResponse](https://apis.io/schemas/zendesk/zendesk-object-trigger-definition-response/)
+- [ObjectTriggerResponse](https://apis.io/schemas/zendesk/zendesk-object-trigger-response/)
+- [ObjectTriggersResponse](https://apis.io/schemas/zendesk/zendesk-object-triggers-response/)
+- [SkillBasedRoutingAttributeDefinitions](https://apis.io/schemas/zendesk/zendesk-skill-based-routing-attribute-definitions/)
+- [SkillBasedRoutingAttributeResponse](https://apis.io/schemas/zendesk/zendesk-skill-based-routing-attribute-response/)
+- [SkillBasedRoutingAttributeValueResponse](https://apis.io/schemas/zendesk/zendesk-skill-based-routing-attribute-value-response/)
+- [SkillBasedRoutingAttributeValuesResponse](https://apis.io/schemas/zendesk/zendesk-skill-based-routing-attribute-values-response/)
+- [SkillBasedRoutingAttributesResponse](https://apis.io/schemas/zendesk/zendesk-skill-based-routing-attributes-response/)
+- …and 28 more published on APIs.io
 
 #### JSON Structure (14)
 
@@ -424,12 +434,13 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Zendesk Essentials Card Api Phrasing Overlay](https://apis.io/overlays/zendesk/zendesk-essentials-card-api-phrasing-overlay/)
 - …and 56 more published on APIs.io
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Zendesk — asyncapi rules](https://apis.io/rules/zendesk/zendesk-asyncapi-spectral-rules/)
 - [Zendesk — jsonschema rules](https://apis.io/rules/zendesk/zendesk-jsonschema-spectral-rules/)
+- [Zendesk API Rules](https://apis.io/rules/zendesk/zendesk-rules/)
 - [Zendesk API Rules](https://apis.io/rules/zendesk/zendesk-spectral-rules/)
 
 #### Security (4)
@@ -471,13 +482,15 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.zendesk.com/)
-- [Documentation](https://www.zendesk.com/)
+- [Documentation](https://developer.zendesk.com/)
 - [Getting started](https://developer.zendesk.com/documentation/api-basics/getting-started/zendesk-api-resources/)
+- [API reference](https://developer.zendesk.com/api-reference/)
 - [Pricing](https://www.zendesk.com/pricing/)
 - [Support](https://support.zendesk.com/hc/en-us/community/topics)
 - [Changelog](https://developer.zendesk.com/api-reference/changelog/changelog/)
 - [Blog](https://www.zendesk.com/help-center-closed/)
 - [Security](https://www.zendesk.com/trust-center/)
+- [Compliance](https://www.zendesk.com/trust-center/)
 - [Terms of service](https://www.zendesk.com/company/agreements-and-terms/zendesk-customer-agreement/)
 - [Privacy policy](https://www.zendesk.com/company/agreements-and-terms/privacy-notice/)
 - [GitHub](https://github.com/zendesk)
@@ -485,18 +498,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 71.2** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 73.6** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 53.0 |
+| Discoverability | 78.6 |
+| Contract quality | 57.6 |
 | Contract governance | 18.2 |
-| Operational transparency | 78.9 |
+| Operational transparency | 71.4 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 84.2 |
+| Access clarity | 91.5 |
 
-**Agent readiness 35.0** — agent-ready
+**Agent readiness 34.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -509,7 +522,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -521,6 +534,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
